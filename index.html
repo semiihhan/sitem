@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semih Han</title>
+  <style>
+    body { font-family: sans-serif; background: #0d1117; color: white;
+           text-align: center; padding: 80px 20px; }
+    button { padding: 12px 24px; font-size: 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Selam, ben Semih Han 👋</h1>
+  <p>Bu benim ilk web sitem.</p>
+  <button onclick="say()">Bana tıkla</button>
+  <p id="sonuc">0 kez tıklandı</p>
+  <script>
+    let sayi = 0;
+    function say() {
+      sayi++;
+      document.getElementById("sonuc").textContent = sayi + " kez tıklandı";
+    }
+  </script>
+</body>
+</html>
